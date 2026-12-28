@@ -1,0 +1,3 @@
+[submodule "vendor/venice-skills"]
+	path = vendor/venice-skills
+	url = git@github.com:veniceai/skills.git
